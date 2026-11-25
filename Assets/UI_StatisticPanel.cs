@@ -18,20 +18,30 @@ public class UI_StatisticPanel : MonoBehaviour
 
     private void PlayerCoin_OnCoinAdd(int obj)
     {
-        coinText.text = "Coins: " + obj.ToString();
+        ModifyCoinText(obj);
     }
 
     private void PlayerCoin_OnCoinInit(int obj)
+    {
+        ModifyCoinText(obj);
+    }
+
+    private void ModifyCoinText(int obj)
     {
         coinText.text = "Coins: " + obj.ToString();
     }
 
     private void PlayerHealth_OnHealthInnit(int health)
     {
-        healthText.text = "Health: " + health.ToString();
+        ModifyHealthText(health);
     }
 
     private void PlayerHealth_OnAddHealth(int health)
+    {
+        ModifyHealthText(health);
+    }
+
+    private void ModifyHealthText(int health)
     {
         healthText.text = "Health: " + health.ToString();
     }
