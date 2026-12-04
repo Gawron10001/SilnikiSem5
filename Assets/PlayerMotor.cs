@@ -19,6 +19,7 @@ public class PlayerMotor : MonoBehaviour
     void Start()
     {
         _rigidbody2D = GetComponent<Rigidbody2D>();
+        DontDestroyOnLoad(gameObject);
     }
 
     private void FixedUpdate()
