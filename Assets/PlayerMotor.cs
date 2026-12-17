@@ -15,10 +15,13 @@ public class PlayerMotor : MonoBehaviour
     public int maxJump = 1;
     private int _currentJump;
     public float maxSpeedX = 10;
+    private PlayerBounce _bounce;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         _rigidbody2D = GetComponent<Rigidbody2D>();
+        _bounce = GetComponent<PlayerBounce>();
     }
 
     private void FixedUpdate()
@@ -70,6 +73,8 @@ public class PlayerMotor : MonoBehaviour
 
     void OnJump()
     {
+        if(_bounce != null && _bounce.CanBounce) return;
+
         if (_currentJump < maxJump)
         {
             _rigidbody2D.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);

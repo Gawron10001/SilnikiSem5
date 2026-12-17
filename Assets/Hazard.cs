@@ -8,6 +8,8 @@ public class Hazard : MonoBehaviour
     {
         if (collision.TryGetComponent(out PlayerHealth health))
         {
+            if(collision.TryGetComponent(out PlayerBounce bounce) && bounce.IsProtected) return;
+
             health.AddHealth(-damage);
         }
     }

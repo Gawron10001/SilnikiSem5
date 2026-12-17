@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 7964227261377413048}
   - component: {fileID: 5734522800986545556}
   - component: {fileID: 1693730765804303967}
+  - component: {fileID: 5914246284879008328}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -143,7 +144,7 @@ MonoBehaviour:
   jumpForce: 10
   stoppingPoint: 0.1
   stoppingForce: 10
-  maxJump: 2
+  maxJump: 1
   maxSpeedX: 10
 --- !u!50 &7964227261377413048
 Rigidbody2D:
@@ -231,3 +232,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   maxHealth: 15
+--- !u!114 &5914246284879008328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3378239892747561676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3d86a4bc65e399418afe159453d1aa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBounce
+  bounceForce: 12
+  protectTime: 0.2
+  BounceCommunicat: {fileID: 1104114961272979186, guid: 0fcd880d84204fc448c162cf9b5e7485, type: 3}
